@@ -13,7 +13,7 @@ ex:(male to male ports)
   (male to female ports)
   (female to female ports)
 
-Table 1. Information collected from various sources
+### Table 1. Information collected from various sources
 
 |SL.No|Components or Parts Used |Mechanism/Working  Principle Identified |Links|
 |-----|-------------------------|-----------------------------------------|------|
