@@ -1,4 +1,5 @@
-***
+# Components Required
+
 1. Arduino Mega 2560+
      USB Cable
 2. DC geared motor (30 or 60 rpm)
