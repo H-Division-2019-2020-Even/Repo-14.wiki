@@ -96,3 +96,9 @@ List of design functions
 ### MORPHOLOGICAL CHART
 
 ![1](file:///C:/Users/Hp/Downloads/WhatsApp%20Image%202020-02-02%20at%208.47.16%20PM.jpeg)
+
+### 2.5 Concept Generation
+
+2.5.1 Concept 1
+
+
