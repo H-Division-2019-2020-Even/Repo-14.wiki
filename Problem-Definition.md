@@ -34,9 +34,13 @@ To design a semiautomatic tape dispenser ,which is able to cut the tape at any r
 |4|Dispenser should be user friendly|
 
 ### 1.4 Identifying the constraints
-|||
+|Sl.no|Constraints|
 |---|-----|
-
+|1|Machine should be portable|
+|2|Machine should work for at least half an hour|
+|3|Machine should be durable|
+|4|It should be made up of no toxic material|
+|5|Cost of machine should be between RS 3000-4000|
 
 ### 1.5 Establish Functions
 
