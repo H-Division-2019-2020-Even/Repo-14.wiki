@@ -95,4 +95,4 @@ List of design functions
 
 ### MORPHOLOGICAL CHART
 
-![1](C:\Users\Hp\Downloads\WhatsApp Image 2020-02-02 at 8.47.16 PM.jpg)
+![1](file:///C:/Users/Hp/Downloads/WhatsApp%20Image%202020-02-02%20at%208.47.16%20PM.jpeg)
