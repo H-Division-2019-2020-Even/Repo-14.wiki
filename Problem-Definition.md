@@ -5,7 +5,7 @@ To design a semiautomatic tape dispenser ,which is able to cut the tape at any r
 ### 1.1 Question and answer
  
 |Question|          Answer         |Objective/Function/Constraint|
-|--------|-------------------------|--------------------------|
+|-----------------------|-------------------------|---------------|
 |1. machine should be fixed or portable?|The machine should be portable|Objective|
 |2. machine should  work automatically or manually ?|Machine must be semiautomatic|Objective|
 |3. what about Machine handling and maintenance ?|Machine should be user friendly and easy maintenance|Objective|
