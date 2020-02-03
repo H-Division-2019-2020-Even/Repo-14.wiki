@@ -105,4 +105,7 @@ List of design functions
 
 2.5.1 Concept 1
 
+![C1](https://github.com/H-Division-2019-2020-Even/Repo-14/blob/master/WhatsApp%20Image%202020-02-02%20at%208.23.34%20PM.jpeg?raw=true)
+
+2.5.2 Concept 2
 
