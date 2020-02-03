@@ -69,7 +69,7 @@ List of design functions
 
 ###2.2 Function tree
 
-![Function tree](file:///C:/Users/Hp/Pictures/Screenshots/Screenshot%20(6).jpg)
+
 
 ###2.3 Function Clustering
 
