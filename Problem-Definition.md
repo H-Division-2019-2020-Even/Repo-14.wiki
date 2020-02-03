@@ -6,12 +6,15 @@ To design a semiautomatic tape dispenser ,which is able to cut the tape at any r
  
 |Question|          Answer         |Objective/Function/Constraint|
 |--------|-------------------------|--------------------------|
-|1. How the machine should be?|The machine should be portable|Objective|
-|2. How should the machine work?|machine must be semiautomatic|Objective|
-|3. Machine handling?|Machine should be user friendly and easy maintenance|Objective|
-|4. Platform where the machine is used?|daily purpose packing|Objective|
-|5. Budget of the dispenser?|Budget range RS3000-4000|Constraints|
-|6. Time during for which the machine has to work?|Dispenser should work for at least for one hour | Constraint |
+|1. machine should be fixed or portable?|The machine should be portable|Objective|
+|2. machine should  work automatically or manually ?|Machine must be semiautomatic|Objective|
+|3. what about Machine handling and maintenance ?|Machine should be user friendly and easy maintenance|Objective|
+|4. what should be the size of the dispenser?|Should not exceed the size of A3 paper|Objective| 
+|5. what should be the  maximum weight of the machine|Less than 2Kg|Constraint|
+|6. Platform where the machine is used?|daily purpose packing|Objective|
+|7. Budget of the dispenser?|Budget range RS3000-4000|Constraints|
+|8. Any expected features| (a)The machine should have indicator to indicate dispense completion.                                                                                                           (b)The machine should sense that the dispensed tape is taken or not To avoid tape jam|Function|
+|9. how much time you want machine to work?|Dispenser should work at least for one hour | Constraint |
 
 
 
@@ -19,10 +22,10 @@ To design a semiautomatic tape dispenser ,which is able to cut the tape at any r
 
 |Observation from Surveys|Requirements|
 |------------------------|------------|
-|1. Weight of the machine | Should be portable|
+|1. Weight of the machine | Light weight as much as possible and Should be portable|
 |2. No of operations| The machine should work for at least one hour|
 |3. Cost|Budget range RS 3000-4000|
-|4. Length of tape to be dispensed |Depends on the digital input|
+|4. Length of tape to be dispensed |of required length specified by user |
 |5. Materials to be used| Materials used should protect the equipment , should be light weight|
 
 ### 1.3 Identifying Client's Objects 
