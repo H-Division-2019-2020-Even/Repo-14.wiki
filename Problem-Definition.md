@@ -40,11 +40,9 @@ Cutting the cellophane tape or band aid tape is the most cumbersome activity if 
 ### 1.4 Identifying the constraints
 |Sl.no|Constraints|
 |---|-----|
-|1|Machine should be portable|
-|2|Machine should work for at least half an hour|
-|3|Machine should be durable|
-|4|It should be made up of no toxic material|
-|5|Cost of machine should be between RS 3000-4000|
+|1|weight of the  Dispenser should not be more than 2Kg|
+|2|Machine should work for at least for one hour|
+|3|Cost of machine should be between RS 3000-4000|
 
 ### 1.5 Establish Functions
 
@@ -53,12 +51,12 @@ List of design functions
 |SL. No|Functions|
 |-|---------|
 |1|Hold the tape|
-|2|Rotate the tape|
-|3|To cut the tape|
+|2|Rotattion of  the tape|
+|3|cut the tape|
 |4|Sense the availability of the tape|
-|5|Insulation|
+|5|housing|
 |6|Control system|
-|7|Validate|
+|7|indication|
 
 ### 2.Conceptual Design and Product Architecture
 2.1 Establishing Functions
@@ -67,13 +65,11 @@ List of design functions
 |-----|---------|
 |1|Sense the Tape|
 |2|Hold the Tape|
-|3|Roll the Tape|
-|4|Dispense the Tape|
+|3|rotate the Tape|
+|4|cut the Tape|
 |5|Process complete Indication|
 
 ###2.2 Function tree
-
-![FT](https://github.com/H-Division-2019-2020-Even/Repo-14/blob/master/Screenshot%20(6).jpg?raw=true)
 
 ###2.3 Function Clustering
 
