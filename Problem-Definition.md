@@ -71,7 +71,10 @@ List of design functions
 
 ###2.2 Function tree
 
+![FT](https://github.com/H-Division-2019-2020-Even/Repo-14/blob/master/Screenshot%20(6).jpg?raw=true)
+
 ###2.3 Function Clustering
+
 
 ![Function Clustering](file:///C:/Users/Hp/Pictures/Screenshots/Screenshot%20(7).jpg)
 
