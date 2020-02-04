@@ -73,10 +73,9 @@ List of design functions
 
 ![FT](https://github.com/H-Division-2019-2020-Even/Repo-14/blob/master/Screenshot%20(6).jpg?raw=true)
 
+### 2.3 Function Clustering
 
-
-
-
+![FC](https://github.com/H-Division-2019-2020-Even/Repo-14/blob/master/Screenshot%20(7).png?raw=true)
 
 ### 2.3.1 Sub Systems Identified
 
