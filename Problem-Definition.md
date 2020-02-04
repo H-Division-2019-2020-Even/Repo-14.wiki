@@ -1,6 +1,6 @@
 # PROBLEM DEFINITION
-## Need Statements:
-To design a semiautomatic tape dispenser ,which is able to cut the tape at any required length. It should user friendly.Easy maintenance ,the budget the system should be around around the range RS 3000-4000.The machine should operate for at least for one hour. 
+## Need Statement:
+Cutting the cellophane tape or band aid tape is the most cumbersome activity if needed to be done for many times. The gift wrapping or band aid wrapping becomes considerably easier if we have an automatic tape dispensing machine.  
   
 ### 1.1 Question and answer
  
@@ -29,12 +29,13 @@ To design a semiautomatic tape dispenser ,which is able to cut the tape at any r
 |5. Materials to be used| Materials used should protect the equipment , should be light weight|
 
 ### 1.3 Identifying Client's Objects 
-
-|1|Dispenser should be semiautomatic|
+|Sl.no|Objects|
 |-|---------------------------------|
-|2|Dispenser should be hygienic|
+|1|Dispenser should be semiautomatic|
+|2|Dispenser should be of standard materials|
 |3|dispenser should be portable|
 |4|Dispenser should be user friendly|
+|5|Dispenser should be of high efficiency
 
 ### 1.4 Identifying the constraints
 |Sl.no|Constraints|
