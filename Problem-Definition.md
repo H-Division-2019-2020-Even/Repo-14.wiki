@@ -79,11 +79,16 @@ List of design functions
 
 ### 2.3.1 Sub Systems Identified
 
-1.Tape Handling Unit
+1.  Tape Handling Unit.
 
-2.Tape Dispensing Unit
+2.  Tape Dispensing Unit.
 
-3.Casing
+3.  Cutting mechanism.
+
+4.  Control system.
+
+5.  Casing.
+
 
 
 
