@@ -9,7 +9,7 @@ Cutting the cellophane tape or band aid tape is the most cumbersome activity if 
 |1. machine should be fixed or portable?|The machine should be portable|Objective|
 |2. machine should  work automatically or manually ?|Machine must be semiautomatic|Objective|
 |3. what about Machine handling and maintenance ?|Machine should be user friendly and easy maintenance|Objective|
-|4. what should be the size of the dispenser?|Should not exceed the size of A3 paper|Objective| 
+|4. what should be the size of the dispenser?|Should not exceed the size of A3 paper|Constarint 
 |5. what should be the  maximum weight of the machine|Less than 2Kg|Constraint|
 |6. Platform where the machine is used?|daily purpose packing|Objective|
 |7. Budget of the dispenser?|Budget range RS3000-4000|Constraints|
@@ -43,6 +43,7 @@ Cutting the cellophane tape or band aid tape is the most cumbersome activity if 
 |1|weight of the  Dispenser should not be more than 2Kg|
 |2|Machine should work for at least for one hour|
 |3|Cost of machine should be between RS 3000-4000|
+|4|The machine size should not exceed the size of A3 sheet|
 
 ### 1.5 Establish Functions
 
