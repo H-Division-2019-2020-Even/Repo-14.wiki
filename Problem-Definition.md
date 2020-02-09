@@ -84,7 +84,7 @@ Machine should indicate the user that the dispension is completed and it should 
 
 ### 2.2 Function Tree 
 
-![FC](https://github.com/H-Division-2019-2020-Even/Repo-14/blob/master/Screenshot%20(7).png?raw=true)
+![function tree](https://github.com/H-Division-2019-2020-Even/Repo-14/blob/master/Screenshot%20(19).png)
 
 ### 2.3 Function Clustering
 
