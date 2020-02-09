@@ -47,7 +47,7 @@ Cutting the cellophane tape or band aid tape is the most cumbersome activity if 
 |3|Cost of machine should be between RS 3000-4000|
 |4|The machine size should not exceed the size of A3 sheet|
 
-**_Problem definition version 1.2:-_ **Design a semi-automatic tape dispenser  machine made up of standard materials, which is also portable, user friendly and of high efficiency. Machine should not exceed the size of A3 sheet, weight should be less than 2Kg. The budget to build the machine should be with in Rs. 4000 and it should work continuously atleast for one hour. 
+**_Problem definition version 1.2_**:-Design a semi-automatic tape dispenser  machine made up of standard materials, which is also portable, user friendly and of high efficiency. Machine should not exceed the size of A3 sheet, weight should be less than 2Kg. The budget to build the machine should be with in Rs. 4000 and it should work continuously atleast for one hour. 
 
 
 ### 1.5 Establish Functions
@@ -88,7 +88,7 @@ Machine should indicate the user that the dispension is completed and it should 
 
 ### 2.3 Function Clustering
 
-
+![clustering](https://github.com/H-Division-2019-2020-Even/Repo-14/blob/master/Screenshot%20(20).png)
 
 ### 2.3.1 Sub Systems Identified
 
