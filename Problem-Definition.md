@@ -35,7 +35,9 @@ Cutting the cellophane tape or band aid tape is the most cumbersome activity if 
 |2|Dispenser should be of standard materials|
 |3|dispenser should be portable|
 |4|Dispenser should be user friendly|
-|5|Dispenser should be of high efficiency
+|5|Dispenser should be of high efficiency| 
+
+_Problem definition version 1.1:-_ Design a semi-automatic tape dispenser  machine made up of standard materials, which is also portable, user friendly and of high efficiency. 
 
 ### 1.4 Identifying the constraints
 |Sl.no|Constraints|
@@ -44,6 +46,9 @@ Cutting the cellophane tape or band aid tape is the most cumbersome activity if 
 |2|Machine should work for at least for one hour|
 |3|Cost of machine should be between RS 3000-4000|
 |4|The machine size should not exceed the size of A3 sheet|
+
+_Problem definition version 1.2:-_ Design a semi-automatic tape dispenser  machine made up of standard materials, which is also portable, user friendly and of high efficiency. Machine should not exceed the size of A3 sheet, weight should be less than 2Kg. The budget to build the machine should be with in Rs. 4000 and it should work continuously atleast for one hour. 
+
 
 ### 1.5 Establish Functions
 
@@ -54,10 +59,14 @@ List of design functions
 |1|Hold the tape|
 |2|Rotattion of  the tape|
 |3|cut the tape|
-|4|Sense the availability of the tape|
+|4|Sense the availability of tape|
 |5|housing|
 |6|Control system|
 |7|indication|
+
+_Problem definition version 1.3:-_ Design a semi-automatic tape dispenser  machine made up of standard materials, which is also portable, user friendly and of high efficiency. Machine should not exceed the size of A3 sheet, weight should be less than 2Kg. The budget to build the machine should be with in Rs. 4000 and it should work continuously atleast for one hour. 
+Machine should indicate the user that the dispension is completed and it should not dispense another tape if the tape dispensed earlier isn't taken by the user.
+
 
 ### 2.Conceptual Design and Product Architecture
 2.1 Establishing Functions
@@ -69,6 +78,9 @@ List of design functions
 |3|rotate the Tape|
 |4|cut the Tape|
 |5|Process complete Indication|
+|6|Return to original position(blade)|
+|7|sense the dispensed tape|
+|8|indicate tape availability|
 
 ### 2.2 Function Tree 
 
