@@ -131,6 +131,5 @@ Machine should indicate the user that the dispension is completed and it should 
 
 ![C2](https://github.com/H-Division-2019-2020-Even/Repo-14/blob/master/WhatsApp%20Image%202020-02-02%20at%208.24.23%20PM.jpeg?raw=true)
 
-2.5.4 Concept 4
-![F4](https://github.com/H-Division-2019-2020-Even/Repo-14/blob/master/WhatsApp%20Image%202020-02-01%20at%208.50.09%20PM.jpeg?raw=true)
+2.5.3 Concept 3
 
