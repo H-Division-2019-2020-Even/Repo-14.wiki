@@ -133,3 +133,5 @@ Machine should indicate the user that the dispension is completed and it should 
 
 2.5.3 Concept 3
 
+![concept 3](https://github.com/H-Division-2019-2020-Even/Repo-14/blob/master/WhatsApp%20Image%202020-02-02%20at%2010.43.07%20PM.jpeg)
+
