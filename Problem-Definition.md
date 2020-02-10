@@ -144,6 +144,6 @@ Machine should indicate the user that the dispension is completed and it should 
 |-----------|------------------|----------------|
 |1.|semi-automatic|9|
 |2.|User friendly|8 |
-|3.|Poratability|7|
-|4.|Use of standard materials|6|
-|5.|Efficiency|5|
+|3.|Portability|7|
+|4.|Efficiency|6|
+|5.|Use of standard materials|5|
