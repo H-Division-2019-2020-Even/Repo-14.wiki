@@ -167,26 +167,26 @@ Machine should indicate the user that the dispension is completed and it should 
 |Concepts|Objectives|Score given|Justification|
 |------------|-------------|----------------|-----------------|
 |Concept 1||||
-||Semi-automatic|
-||User friendly|
-||portability|
-||Efficiency|
-||Use of standard materials|
+||Semi-automatic|- -|No electrical component is used|
+||User friendly|0|As it's basic model, it is available at low prize|
+||portability|+|Much components are not used, it is light weight|
+||Efficiency|-|If taping process is required for long time then manual work is cumbersome|
+||Use of standard materials|++|Less standard materials used|
 |Concept 2||||
-||Semi-automatic|
-||User friendly|
-||portability|
-||Efficiency|
-||Use of standard materials|
+||Semi-automatic|Datum|It meets the need statement|
+||User friendly|Datum|Can dispense the tape efficiently and process completion indication is present|
+||portability|Datum|It is portable as single unit|
+||Efficiency|Datum|Can be used for long time|
+||Use of standard materials|Datum|Limited components are used|
 |Concept 3||||
-||Semi-automatic|
-||User friendly|
-||portability|
-||Efficiency|
-||Use of standard materials|
+||Semi-automatic|-|Not completely semiautomatic|
+||User friendly|-|Absence of indication/indicator|
+||portability|+|Less components, less weight;portable|
+||Efficiency|0|Can be used for long time|
+||Use of standard materials|+|Can be used for long time|
 |Concept 4||||
-||Semi-automatic|
-||User friendly|
-||portability|
-||Efficiency|
-||Use of standard materials|
+||Semi-automatic|0|It meets the need statement|
+||User friendly|0|Can dispense the tape efficiently and process completion indication is present|
+||portability|0|It is portable|
+||Efficiency|-|Input is more which reducible|
+||Use of standard materials|+|Can be used for long time|
