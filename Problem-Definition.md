@@ -140,7 +140,7 @@ Machine should indicate the user that the dispension is completed and it should 
 ## 2.6  Concept selection
 ### weightage to objective
 
-|Sl.No|Objectives|Weightages|
+|Sl.No|Objectives|Weightage|
 |-----------|------------------|----------------|
 |1.|semi-automatic|9|
 |2.|User friendly|8 |
