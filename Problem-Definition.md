@@ -150,7 +150,7 @@ Machine should indicate the user that the dispension is completed and it should 
 |5.|Use of standard materials|5|
 
 ### 2.6.2 Pugh Chart
-|Objectives|Weightage|Concept 1|Concept 2|Concept 3|Concept 4|
+|Objectives|Weightage| Concept 1| Concept 2| Concept 3| Concept 4|
 |----------|----------|--------|---------|---------|----------|
 |Semi-automatic|9|--|Datum|-|0|
 |User friendly|8|0|Datum|-|-|
@@ -159,4 +159,6 @@ Machine should indicate the user that the dispension is completed and it should 
 |Use of standard material|5|++|Datum|+|-|
 |+Score||17|0|12|6|
 |-Score||24|0|17|13|
-|Total||-7|0|-5|7|
+|Total||-7|0|-5|-7|
+
+### The design selected  is:- concept 2
