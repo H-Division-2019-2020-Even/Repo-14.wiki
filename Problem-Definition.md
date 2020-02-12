@@ -188,5 +188,5 @@ Machine should indicate the user that the dispension is completed and it should 
 ||Semi-automatic|0|It meets the need statement|
 ||User friendly|0|Can dispense the tape efficiently and process completion indication is present|
 ||portability|0|It is portable|
-||Efficiency|-|Input is more which reducible|
+||Efficiency|-|Input is more which is reducible|
 ||Use of standard materials|+|Can be used for long time|
