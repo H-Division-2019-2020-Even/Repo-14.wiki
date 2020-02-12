@@ -136,7 +136,7 @@ Machine should indicate the user that the dispension is completed and it should 
 ![concept 3](https://github.com/H-Division-2019-2020-Even/Repo-14/blob/master/WhatsApp%20Image%202020-02-02%20at%2010.43.07%20PM.jpeg)
 
 2.5.4 Concept 4
-![Design 4](https://github.com/H-Division-2019-2020-Even/Repo-14/blob/master/IMG-20200211-WA0007.jpg)
+
 ## 2.6  Concept selection
 ### weightage to objective
 
@@ -147,3 +147,15 @@ Machine should indicate the user that the dispension is completed and it should 
 |3.|Portability|7|
 |4.|Efficiency|6|
 |5.|Use of standard materials|5|
+
+### 2.6.2 Pugh Chart
+|Objectives|Weightage|Concept 1|Concept 2|Concept 3|Concept 4|
+|----------|----------|--------|---------|---------|----------|
+|Semi-automatic|9|--|Datum|-|0|
+|User friendly|8|0|Datum|-|-|
+|Portability|7|+|Datum|+|
+|Efficiency|6||Datum|
+|Use of standard material|5|Datum|
+|+Score|||0|
+|-Score|||0|
+|Total|||0|
