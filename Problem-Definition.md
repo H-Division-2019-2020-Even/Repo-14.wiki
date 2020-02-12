@@ -153,12 +153,40 @@ Machine should indicate the user that the dispension is completed and it should 
 |Objectives|Weightage| Concept 1| Concept 2| Concept 3| Concept 4|
 |----------|----------|--------|---------|---------|----------|
 |Semi-automatic|9|--|Datum|-|0|
-|User friendly|8|0|Datum|-|-|
+|User friendly|8|0|Datum|-|0|
 |Portability|7|+|Datum|+|0|
-|Efficiency|6|-|Datum|0|+|
-|Use of standard material|5|++|Datum|+|-|
-|+Score||17|0|12|6|
-|-Score||24|0|17|13|
-|Total||-7|0|-5|-7|
+|Efficiency|6|-|Datum|0|-|
+|Use of standard material|5|++|Datum|+|+|
+|+Score||17|0|12|5|
+|-Score||24|0|17|6|
+|Total||-7|0|-5|-1|
 
 ### The design selected  is:- concept 2
+
+### 2.6.3 Justification
+|Concepts|Objectives|Score given|Justification|
+|------------|-------------|----------------|-----------------|
+|Concept 1||||
+||Semi-automatic|
+||User friendly|
+||portability|
+||Efficiency|
+||Use of standard materials|
+|Concept 2||||
+||Semi-automatic|
+||User friendly|
+||portability|
+||Efficiency|
+||Use of standard materials|
+|Concept 3||||
+||Semi-automatic|
+||User friendly|
+||portability|
+||Efficiency|
+||Use of standard materials|
+|Concept 4||||
+||Semi-automatic|
+||User friendly|
+||portability|
+||Efficiency|
+||Use of standard materials|
