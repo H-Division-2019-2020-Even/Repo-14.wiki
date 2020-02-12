@@ -154,9 +154,9 @@ Machine should indicate the user that the dispension is completed and it should 
 |----------|----------|--------|---------|---------|----------|
 |Semi-automatic|9|--|Datum|-|0|
 |User friendly|8|0|Datum|-|-|
-|Portability|7|+|Datum|+|
-|Efficiency|6||Datum|
-|Use of standard material|5|Datum|
+|Portability|7|+|Datum|+|0|
+|Efficiency|6|-|Datum|0|0|
+|Use of standard material|5|++|Datum|+|-|
 |+Score|||0|
 |-Score|||0|
 |Total|||0|
