@@ -136,7 +136,7 @@ Machine should indicate the user that the dispension is completed and it should 
 ![concept 3](https://github.com/H-Division-2019-2020-Even/Repo-14/blob/master/WhatsApp%20Image%202020-02-02%20at%2010.43.07%20PM.jpeg)
 
 2.5.4 Concept 4
-![design 4](https://github.com/H-Division-2019-2020-Even/Repo-14/blob/master/IMG-20200211-WA0007.jpg)
+![design 4](https://github.com/H-Division-2019-2020-Even/Repo-14/blob/master/f4e3bef7-a166-470b-8848-14968f605ce4%20(3).jfif)
 
 ## 2.6  Concept selection
 ### weightage to objective
