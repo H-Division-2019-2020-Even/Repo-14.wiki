@@ -101,9 +101,7 @@ Machine should indicate the user that the dispension is completed and it should 
 4.  Control system.
 
 5.  Casing.
-
-
-
+ 
 
 
 
@@ -190,3 +188,6 @@ Machine should indicate the user that the dispension is completed and it should 
 ||portability|0|It is portable|
 ||Efficiency|-|Input is more which is reducible|
 ||Use of standard materials|+|Can be used for long time|
+
+### 2.6.4 Selected Design 
+![selected](https://github.com/H-Division-2019-2020-Even/Repo-14/blob/master/WhatsApp%20Image%202020-02-02%20at%208.24.23%20PM.jpeg)
