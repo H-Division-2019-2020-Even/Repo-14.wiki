@@ -15,6 +15,14 @@
 ![control system](https://github.com/H-Division-2019-2020-Even/Repo-14/blob/master/tej%203d%20control%20(2).jfif)
 
 ### circuit Diagram
+![circuit tej](https://github.com/H-Division-2019-2020-Even/Repo-14/blob/master/tej%20circuit%20control.jfif)
 
-
+### Bill of material
+|Sl.NO| Part Name| Material with which part is made up| Specifications| Quantity required| Fabrication process if required|
+|-----|-------------------|----------|----------------|---------|----------|
+|1|LCD display|--|16(char)*2 line display|1|--|
+|2|Matrix keypad|--|4*3:12 key keypad|1|--|
+|3|potentiometer|--|--|1|--|
+|4|nuts and bolts|--|1mm & 2mm|15|--|
+|5|Wires|--|male-male, female-male,normal|20|--|
 
