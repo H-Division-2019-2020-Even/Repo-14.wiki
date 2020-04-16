@@ -20,7 +20,7 @@
 ![control system](https://github.com/H-Division-2019-2020-Even/Repo-14/blob/master/tej%203d%20control%20(2).jfif)
 
 ### circuit Diagram
-
+![circuit control](https://github.com/H-Division-2019-2020-Even/Repo-14/blob/master/circuit%20control.png)
 
 ### Bill of material
 |Sl.NO| Part Name| Material with which part is made up| Specifications| Quantity required| Fabrication process if required|
