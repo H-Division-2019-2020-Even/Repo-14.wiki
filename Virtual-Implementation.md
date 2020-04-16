@@ -11,7 +11,7 @@
 
 ## Sub-system 2
 ### circuit diagram
-
+![circuit dispensing](https://github.com/H-Division-2019-2020-Even/Repo-14/blob/master/circuit%20dispensing.png)
 ##  
 
 ## Sub-system 4
